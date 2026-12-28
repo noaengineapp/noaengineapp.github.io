@@ -1639,4 +1639,5 @@ html{font-synthesis:none}
   color:#13291f;
   padding:9px 18px;
 }
+.actions a.store.line { background:#13291fea; border-color:#ffffff58; color:#eff1e5; }
 @media (max-width:900px) { .actions a.store { padding:5px 12px; } }
