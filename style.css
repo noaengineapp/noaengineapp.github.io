@@ -1627,3 +1627,16 @@ footer a {
 /* 폰트 A: 함렛 강약 + 인스트루먼트 세리프 */
 html{font-synthesis:none}
 .hero h1>span:first-of-type{font-weight:300}
+
+/* 하루마감 소개 페이지로 가는 단추 */
+.actions { flex-wrap:wrap; }
+.actions a.store {
+  font-size:1rem;
+  font-weight:400;
+  border:1px solid #eff1e5;
+  border-radius:10px;
+  background:#eff1e5;
+  color:#13291f;
+  padding:9px 18px;
+}
+@media (max-width:900px) { .actions a.store { padding:5px 12px; } }
