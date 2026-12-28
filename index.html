@@ -37,9 +37,9 @@
     "slogan": "Built for Everyday Life."
   }
   </script>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=1228">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Noto+Sans+KR:wght@400;500;700&amp;family=Hahmlet:wght@300;600;700&amp;display=swap" media="print" onload="this.media='all'">
-  <script defer src="main.js"></script>
+  <script defer src="main.js?v=1228"></script>
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
@@ -92,6 +92,8 @@
     <symbol id="i-paper" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7m-7 4h5"/></symbol>
     <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 2v6m10-6v6M3 11h18m-13 5 2 2 5-5"/></symbol>
     <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></symbol>
+    <symbol id="i-letter" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="1.5"/><path d="M3 6.2 11 13q1 .8 2 0l8-6.800M3 18.500l6.500-6m11.500 6-6.500-6"/></symbol>
+    <path id="hill" d="M0 150C160 70 330 60 520 118S880 190 1060 96s290-60 380-10v700H0Z"/>
   </defs></svg>
 <header><div class="frame nav">
   <a class="brand" href="#top" aria-label="NOA ENGINE 첫 화면"><img src="assets/logo-mark-green.png" alt=""> NOA ENGINE</a>
@@ -105,32 +107,43 @@
       <h1 id="brand-title" aria-label="AI를 다듬어, 일상의 도구로."><span aria-hidden="true">AI를 다듬어,</span><br><span aria-hidden="true">일상의 도구로<span class="stop">.</span></span></h1>
       <p class="hero-sub">기술은 깊게, 일상은 가볍게.</p><p class="signature" lang="en">Built for Everyday Life.</p>
     </div>
-    <div class="hero-foot"><a class="app-cue" href="#apps"><span class="cue-sky"></span><span><small>첫 번째 앱</small><b>하루마감</b></span><span class="cue-arrow"><svg class="icon" aria-hidden="true"><use href="#i-down"></use></svg></span></a><span class="scroll-mark" aria-hidden="true"><i></i> SCROLL</span></div>
+    <div class="hero-foot"><a class="app-cue" href="#apps"><span class="cue-sky"><svg viewBox="0 0 59 37" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M0 0 27 20q2.500 1.800 5 0L59 0M0 37l22-20.500M59 37 37 16.500" stroke="#c9b79f"/><circle cx="29.500" cy="20" r="4.600" fill="#b92d25"/></svg></span><span><small>첫 번째 앱</small><b>하루마감</b></span><span class="cue-arrow"><svg class="icon" aria-hidden="true"><use href="#i-down"></use></svg></span></a><span class="scroll-mark" aria-hidden="true"><i></i> SCROLL</span></div>
   </div>
 </section>
 <section class="product" id="apps" aria-labelledby="apps-title">
-  <div class="portal"><div class="portal-stage"><div class="portal-grid"></div>
+  <div class="portal"><div class="portal-stage"><div class="portal-stars" aria-hidden="true"></div><div class="portal-glow" aria-hidden="true"></div>
     <div class="portal-heading"><p class="eyebrow"><i class="spark"></i> APPS　/　만드는 앱</p><h2 id="apps-title">하루마감</h2></div>
-    <div class="portal-phone" aria-hidden="true"><img src="assets/haru-home.jpg" alt=""><i></i></div>
-    <div class="portal-horizon"></div>
+    <div aria-hidden="true"><svg class="hill" viewBox="0 0 1440 300" preserveAspectRatio="none"><use href="#hill"/></svg><svg class="hill" viewBox="0 0 1440 300" preserveAspectRatio="none"><use href="#hill" transform="matrix(-1 0 0 .8 1440 60)"/></svg></div>
+    <div class="portal-dawn" aria-hidden="true"><i></i><i></i></div>
+    <div class="portal-phone" aria-hidden="true"><img src="assets/haru/screen-home.webp" alt="" width="480" height="923"></div>
   </div></div>
   <div class="day-story"><div class="day-stage">
-    <div class="skies" aria-hidden="true"><img src="assets/ld_sky_morning.jpg" alt=""><img src="assets/ld_sky_day.jpg" alt=""><img src="assets/ld_sky_evening.jpg" alt=""><img src="assets/ld_sky_night.jpg" alt=""></div><div class="night-lights" aria-hidden="true"></div><div class="celestial" aria-hidden="true"><i></i></div><div class="day-shade"></div>
-    <div class="day-layout frame"><div class="day-intro"><p class="app-name"><img src="assets/haru-icon.png" alt=""> 하루마감 <span>ANDROID APP</span></p>
-    <h3>흩어진 하루를,<br>한 장의 기록으로.</h3><p>알림부터 통화 녹음, 메모와 일정까지.<br>휴대폰 안 AI가 오늘을 정리하고 내일 챙길 일을 모아줘요.</p>
+    <div class="skies" aria-hidden="true"><div></div><div></div><div></div><div></div><div></div></div>
+    <div class="stars" aria-hidden="true"></div>
+    <div class="celestial" aria-hidden="true"><i class="sun"></i><img class="moon" src="assets/haru/moon.webp" alt="" width="240" height="240"></div>
+    <div class="hills" aria-hidden="true"><svg class="hill" viewBox="0 0 1440 300" preserveAspectRatio="none"><use href="#hill"/></svg><svg class="hill" viewBox="0 0 1440 300" preserveAspectRatio="none"><use href="#hill" transform="matrix(-1 0 0 .8 1440 60)"/></svg><svg class="hill" viewBox="0 0 1440 300" preserveAspectRatio="none"><use href="#hill" transform="matrix(-1.5 0 0 .55 1840 60)"/></svg></div>
+    <div class="day-layout frame"><div class="day-intro"><p class="app-name"><img src="assets/haru/icon.webp" alt="" width="96" height="96"> 하루마감 <span>ANDROID APP</span></p>
+    <h3>카톡과 통화에<br>흩어진 약속,<br>저녁엔 편지 한 통.</h3><p>휴대폰 안 AI가 오늘 온 소식을 읽고,<br>챙길 일을 모아 저녁마다 하루 편지로 써 드려요.</p>
     <div class="actions"><a class="store" href="https://play.google.com/store/apps/details?id=com.noa.todayreport" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg><span><b>Google Play에서 받기</b><small>한국 · 일부 갤럭시</small></span></a><a class="store line" href="/haru/"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg><span><b>하루마감 보기</b><small>소개 페이지</small></span></a><a href="#features">기능 살펴보기</a></div></div>
-    <div class="collector"><figure class="handset"><img src="assets/haru-home.jpg" alt="하루마감 홈 화면"><img class="report" src="assets/haru-report.jpg" alt="오늘의 하루 리포트 화면" aria-hidden="true"></figure>
-    <div class="fragments" aria-hidden="true"><div class="fragment"><small>알림</small>택배 도착 알림</div><div class="fragment"><small>메모</small>회의 메모</div><div class="fragment"><small>통화</small>통화 기록</div><div class="fragment"><small>일정</small>내일 10시 치과</div></div></div>
+    <div class="collector"><div class="cast">
+      <div class="lamp" aria-hidden="true"></div>
+      <div class="arrival"><figure class="handset"><img src="assets/haru/screen-letter.webp" alt="하루 편지 화면. 편지를 열면 챙길 일이 먼저 보입니다." aria-hidden="true" width="560" height="1076"></figure></div><div class="mound" aria-hidden="true"></div>
+      <u></u><u></u>
+      <div class="mailbox" aria-hidden="true"><img src="assets/haru/box.webp" alt="" width="460" height="460"><img class="open" src="assets/haru/box-open.webp" alt="" width="460" height="460"></div>
+      <div class="bori" role="img" aria-label="집배원 강아지 보리"><img class="on" src="assets/haru/bori-look.webp" alt="" width="640" height="640"><img src="assets/haru/bori-shock.webp" alt="" width="640" height="640"><img src="assets/haru/bori-hold.webp" alt="" width="640" height="640"><img src="assets/haru/bori-party.webp" alt="" width="640" height="640"></div>
+      <div class="mailbox front" aria-hidden="true"><svg class="envelope" viewBox="0 0 140 64" fill="none"><rect x="1" y="1" width="138" height="62" rx="4" fill="#fbf7ef" stroke="#d8cbb8"/><path d="M2 62 54 28M138 62 86 28" stroke="#dccfbc"/><path d="M2 3 64 40q6 3.600 12 0L138 3" fill="#fffdf8" stroke="#cdbda6"/><circle cx="70" cy="38" r="9" fill="#c6352c"/><path d="m70 42.500-4-4a2.600 2.600 0 0 1 4-3.200 2.600 2.600 0 0 1 4 3.200z" fill="#f3a394"/></svg></div>
+    </div>
+    <div class="fragments" aria-hidden="true"><div class="fragment"><small>통화, 김 과장</small>오늘 안에 다시 보내 주세요</div><div class="fragment"><small>카톡, 민지</small>모임 장소 어디로 할까?</div><div class="fragment"><small>알림장</small>동의서는 내일까지요</div><div class="fragment"><small>치과 알림</small>27일 진료 예약 안내</div></div></div>
     <div class="day-controls"><div class="day-label"><span>LIVING DAY</span><small>하루의 풍경</small></div><div class="phases" role="group" aria-label="풍경 시간대 선택"><button type="button" data-phase="0" aria-label="아침 07:00 풍경" aria-pressed="true">아침</button><button type="button" data-phase="1" aria-label="낮 13:00 풍경" aria-pressed="false">낮</button><button type="button" data-phase="2" aria-label="저녁 18:00 풍경" aria-pressed="false">저녁</button><button type="button" data-phase="3" aria-label="밤 22:00 풍경" aria-pressed="false">밤</button></div><time class="clock" datetime="07:00"><span class="clock-text">07:00</span><span class="reels" aria-hidden="true"><i></i><i></i><b></b><i></i><i></i></span></time></div>
     </div>
   </div></div>
-  <div class="features frame" id="features"><article><svg class="icon" aria-hidden="true"><use href="#i-paper"></use></svg><h3>오늘의 마감 보고서</h3><p>흩어진 기록을 매니저가 모아, 오늘 있었던 일을 한눈에 읽을 수 있게 정리해요.</p></article><article><svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg><h3>내일 챙길 일</h3><p>메모와 캘린더에 남겨 둔 약속과 할 일을 모아, 다음 날 다시 챙겨볼 수 있어요.</p></article><article><svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg><h3>휴대폰 안에서만</h3><p>AI가 내 기기에서 기록을 정리해요. 인터넷은 모델과 날씨를 받을 때만 사용해요.</p></article></div>
-  <section class="companions" aria-labelledby="friends-title"><div class="friends-stage"><div class="frame friends-heading"><p class="eyebrow"><i class="spark"></i> 하루마감</p><h3 id="friends-title">하루를 함께하는 <em>단짝</em></h3></div>
-    <div class="track-window" data-lenis-prevent-horizontal><div class="friend-track"><figure class="friend" style="--tint:#ffdab4"><div class="friend-halo"></div><img src="assets/friend_cat.png" alt="" loading="lazy" width="384" height="384"><figcaption><strong>나비</strong><span>고양이</span></figcaption></figure><figure class="friend" style="--tint:#d3dfb6"><div class="friend-halo"></div><img src="assets/friend_dog.png" alt="" loading="lazy" width="384" height="384"><figcaption><strong>보리</strong><span>강아지</span></figcaption></figure><figure class="friend" style="--tint:#ffbaa1"><div class="friend-halo"></div><img src="assets/friend_fox.png" alt="" loading="lazy" width="384" height="384"><figcaption><strong>노을</strong><span>여우</span></figcaption></figure><figure class="friend" style="--tint:#e9ceac"><div class="friend-halo"></div><img src="assets/friend_bear.png" alt="" loading="lazy" width="384" height="384"><figcaption><strong>뭉치</strong><span>곰</span></figcaption></figure><figure class="friend" style="--tint:#f3c9d7"><div class="friend-halo"></div><img src="assets/friend_rabbit.png" alt="" loading="lazy" width="384" height="384"><figcaption><strong>솜이</strong><span>토끼</span></figcaption></figure><figure class="friend" style="--tint:#c7cee9"><div class="friend-halo"></div><img src="assets/friend_owl.png" alt="" loading="lazy" width="384" height="384"><figcaption><strong>달이</strong><span>부엉이</span></figcaption></figure></div></div>
+  <div class="features frame" id="features"><article><svg class="icon" aria-hidden="true"><use href="#i-letter"></use></svg><h3>저녁마다 하루 편지</h3><p>읽을 앱과 기록을 직접 고르고 저녁에 ‘오늘 마감하기’를 누르면, 집배원이 편지를 가져다줘요.</p></article><article><svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg><h3>챙길 일부터</h3><p>편지를 열면 챙길 일이 먼저 보여요. 할 일을 누르면 그 말이 나온 원래 소식을 바로 볼 수 있어요.</p></article><article><svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg><h3>휴대폰 안에서만</h3><p>휴대폰 안에서 읽고 정리해요. 서버로 보내지 않고, 휴대폰 안에 암호화해 저장해요.</p></article></div>
+  <section class="companions" aria-labelledby="friends-title"><div class="friends-stage"><div aria-hidden="true"><svg class="hill" viewBox="0 0 1440 300" preserveAspectRatio="none"><use href="#hill" transform="matrix(-1 0 0 .8 1440 60)"/></svg><div class="friends-ground"></div></div><div class="frame friends-heading"><p class="eyebrow"><i class="spark"></i> 하루마감</p><h3 id="friends-title">편지를 가져다주는 <em>집배원</em></h3></div>
+    <div class="track-window" data-lenis-prevent-horizontal><div class="friend-track"><figure class="friend"><img src="assets/haru/bori-hold.webp" alt="" loading="lazy" width="640" height="640"><figcaption><strong>보리</strong></figcaption></figure><figure class="friend"><img src="assets/haru/post-cat.webp" alt="" loading="lazy" width="420" height="420"><figcaption><strong>고양이</strong></figcaption></figure><figure class="friend"><img src="assets/haru/post-rabbit.webp" alt="" loading="lazy" width="420" height="420"><figcaption><strong>토끼</strong></figcaption></figure><figure class="friend"><img src="assets/haru/post-fox.webp" alt="" loading="lazy" width="420" height="420"><figcaption><strong>여우</strong></figcaption></figure><figure class="friend"><img src="assets/haru/post-bear.webp" alt="" loading="lazy" width="420" height="420"><figcaption><strong>곰</strong></figcaption></figure><figure class="friend"><img src="assets/haru/post-owl.webp" alt="" loading="lazy" width="420" height="420"><figcaption><strong>부엉이</strong></figcaption></figure></div></div>
   </div></section>
 </section>
 <div class="marquee" aria-hidden="true"><div><span>Built for Everyday Life <i>✦</i> 기술은 깊게, 일상은 가볍게 <i>✦</i></span><span>Built for Everyday Life <i>✦</i> 기술은 깊게, 일상은 가볍게 <i>✦</i></span><span>Built for Everyday Life <i>✦</i> 기술은 깊게, 일상은 가볍게 <i>✦</i></span><span>Built for Everyday Life <i>✦</i> 기술은 깊게, 일상은 가볍게 <i>✦</i></span></div></div>
-<section id="technology" class="technology"><div class="frame tech-layout"><div><p class="eyebrow warm"><i class="spark"></i> TECHNOLOGY</p><p class="tech-name">NOA ENGINE AI</p><h2>기술은 안쪽에.<br>편리함은 일상에.</h2><p class="body-copy">NOA ENGINE AI는 앱의 기능을 뒷받침하는 내부 기술입니다. 하루마감에서는 휴대폰 안에서 AI가 기록을 정리해 하루 보고서를 만듭니다.</p></div>
+<section id="technology" class="technology"><div class="frame tech-layout"><div><p class="eyebrow warm"><i class="spark"></i> TECHNOLOGY</p><p class="tech-name">NOA ENGINE AI</p><h2>기술은 안쪽에.<br>편리함은 일상에.</h2><p class="body-copy">NOA ENGINE AI는 앱의 기능을 뒷받침하는 내부 기술입니다. 하루마감에서는 휴대폰 안에서 AI가 기록을 정리해 하루 편지를 씁니다.</p></div>
   <figure class="tech-device"><figcaption><svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg> 내 휴대폰 안에서</figcaption>
     <svg class="circuit" viewBox="0 0 260 264" preserveAspectRatio="none" aria-hidden="true"><g class="circuit-base"><path d="M48 40V88Q48 98 58 98H120Q130 98 130 108V137 M130 137V183Q130 193 140 193H202Q212 193 212 203V236 M130 137H254"/></g><path id="record-route" class="trace" pathLength="1" d="M48 40V88Q48 98 58 98H120Q130 98 130 108V137V183Q130 193 140 193H202Q212 193 212 203V236"/><path class="blocked" pathLength="1" d="M130 137H254"/><path class="barrier" d="M255 125v24"/>
       <g class="flow-lights" fill="#ffdfae">
@@ -138,7 +151,7 @@
         <circle r="1.7"><animateMotion dur="3.6s" begin="-1.8s" repeatCount="indefinite"><mpath href="#record-route"/></animateMotion></circle>
         <circle r="2.3"><animateMotion dur="2.6s" repeatCount="indefinite" path="M130 137H251H130"/></circle>
       </g></svg>
-    <ol><li>기록</li><li><img src="assets/logo-mark-green.png" alt="">휴대폰 안 AI</li><li>보고서</li></ol>
+    <ol><li>기록</li><li><img src="assets/logo-mark-green.png" alt="">휴대폰 안 AI</li><li>하루 편지</li></ol>
     <p>기록은 휴대폰 안에만 암호화해 저장하며, 기기 밖으로 보내지 않습니다.</p></figure></div></section>
 <section class="about" id="studio"><div class="frame about-layout"><div class="print" aria-hidden="true"><img src="assets/logo-mark-green.png" alt=""><i class="print-orbit"></i></div><div><p class="eyebrow"><i class="spark"></i> ABOUT</p><h2>작은 불편함에서<br>만들기 시작합니다.</h2><p class="body-copy">NOA ENGINE은 한 명의 개발자가 직접 기획하고 개발하는 앱·소프트웨어 브랜드입니다. 매일 겪는 작은 불편함에서 출발해, 매일 쓸 수 있는 도구를 만듭니다.</p><p class="body-copy">‘노아엔진’이라는 이름은 노아의 방주에서 영감을 받았습니다.</p></div></div></section>
 <section class="contact" id="contact"><div class="frame"><p class="eyebrow"><i class="spark"></i> CONTACT</p><h2>더 나은 일상의 시작,<br>당신의 이야기에서.</h2><div class="contact-actions"><a class="email" href="mailto:noaengine.app@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg> <span class="address">noaengine.app@gmail.com</span></a>
